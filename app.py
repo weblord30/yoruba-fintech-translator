@@ -88,6 +88,11 @@ category = st.selectbox(
 )
 
 examples = {
-    "Authentication":           ["Enter your PIN", "OTP verified successfully", "Login successful"],
-    "Balance Enquiry":          ["Your account balance is", "Insufficient funds for this transaction", "Available balance"],
-    "Transfer Instruction":
+    "Authentication": ["Enter your PIN", "OTP verified successfully", "Login successful"],
+    "Balance Enquiry": ["Your account balance is", "Insufficient funds for this transaction", "Available balance"],
+    "Transfer Instruction": ["Transfer successful", "Enter beneficiary account number", "Daily transfer limit"],
+    "Transaction Alert": ["Your account has been credited", "Your account has been debited", "Transaction is pending"],
+    "Error Message": ["Insufficient balance", "Network error occurred", "Please try again later"],
+    "Account Security": ["Your account has been blocked", "Suspicious activity detected", "Do not share your PIN with anyone"],
+    "Bank Charge Notification": ["Monthly maintenance fee deducted", "No charge for this transaction", "Transfer fee deducted"],
+}
